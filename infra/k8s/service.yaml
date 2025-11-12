@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: goofy-harsha-5a6aa63c36-srv
+spec:
+  selector:
+    app: goofy-harsha-5a6aa63c36
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
